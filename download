@@ -1,0 +1,5 @@
+data/
+out/
+*.pkl
+*.json
+__pycache__/

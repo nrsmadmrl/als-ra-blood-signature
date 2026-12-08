@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+xgboost
+shap
+lifelines
+pymoo
+networkx
+requests
+matplotlib
